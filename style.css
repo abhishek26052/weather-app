@@ -76,8 +76,12 @@
 }
 
 .boxes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     height: 11vh;
     width: 15vw;
+    font-weight: 600;
     background-color: white;
     border-radius: 5px;
     outline: none;

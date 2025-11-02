@@ -1,0 +1,46 @@
+const input = document.querySelector('.city');
+const button = document.querySelector('.search-btn');
+var temp = document.getElementById('temperature');
+var maindata = document.getElementById('main-data');
+var humidity = document.getElementById('humidity');
+var windspeed = document.getElementById('wind-speed');
+var feelslike = document.getElementById('feels-like');
+const apiKey = '67628a56d86688eadc7e67b7a58ecf62';
+var cityName;
+
+button.addEventListener('click', function () {
+   cityName = input.value
+   if(cityName === ""){
+      
+   }else{
+   const apiUrl = `https://api.openweathermap.org/data/2.5/weather?q=${cityName}&appid=${apiKey}&units=metric`;
+
+
+   //apicall
+   const response = fetch(apiUrl)
+      .then((response) => {
+         return response.json()
+      })
+      .then((data) => {
+         const temperature = (data.main.temp);
+         const main = (data.weather[0].description);
+         const hum = (data.main.humidity);
+         const wind =(data.wind.speed);
+         const feel = (data.main.feels_like)
+
+
+         temp.innerText += temperature;
+         maindata.innerText += main;
+         humidity.innerText += hum;
+         windspeed.innerText += wind;
+         feelslike.innerText += feel;
+      })
+      .catch((error) => {
+         console.log(error);
+      })
+}
+
+})
+
+
+
