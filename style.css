@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+
+
+}
+
+.body {
+    height: 100vh;
+    width: 100vw;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.card {
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: column;
+    align-items: center;
+    border-radius: 5px;
+    height: 85vh;
+    width: 51vw;
+    background-image: url(../weather-app/assets/stock-photo-blue-purple-green-gradient-soft-pastel-color-gradient-holographic-blurred-abstract-background-2290224159.jpg);
+
+}
+
+.card h1 {
+    margin-top: 25px;
+}
+
+.search-sec {
+    margin-top: 17px;
+}
+
+.search-sec input {
+    border-radius: 4px;
+    height: 41px;
+    border: white;
+    width: 25vw;
+    margin: 10px;
+    padding: 8px 12px;
+    font-size: medium;
+    font-weight: 400;
+    outline: none;
+}
+
+.search-sec button {
+    background-color: blue;
+    border: white;
+    color: white;
+    font-weight: bold;
+    margin: 0;
+    height: 41px;
+    width: 95px;
+    border-radius: 4px;
+}
+
+.logo-img {
+    height: 74px;
+    margin-bottom: 20px;
+}
+
+.temp-sec {
+    text-align: center;
+}
+
+.temp-sec h2 {
+    margin-bottom: 10PX;
+}
+
+.temp-sec p {
+    font-weight: bold;
+}
+
+.boxes {
+    height: 11vh;
+    width: 15vw;
+    background-color: white;
+    border-radius: 5px;
+    outline: none;
+}
+
+.bottom-card {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+}
