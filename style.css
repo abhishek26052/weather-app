@@ -73,6 +73,7 @@
 
 .temp-sec p {
     font-weight: bold;
+    text-align: center;
 }
 
 .boxes {
@@ -91,4 +92,7 @@
     margin-top: 30px;
     display: flex;
     gap: 20px;
+}
+#loading-img {
+    display: none;
 }
